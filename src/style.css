@@ -39,6 +39,7 @@ fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap
 legend { padding: 0; margin-bottom: 6px; }
 legend, .field > label:not(.pick), .row label { font-weight: 550; }
 .hint { margin: 0; color: var(--soft); font-size: 13.5px; overflow-wrap: anywhere; }
+.hint a { color: inherit; }
 input[type='range'] { width: 100%; margin: 0; }
 input[type='text'] {
   font: inherit; color: inherit; padding: 8px 10px; width: 100%;

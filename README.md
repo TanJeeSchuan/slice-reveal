@@ -4,6 +4,8 @@ Turns any image into a video of a jelly slab being chopped into smaller and smal
 
 ![Four stages of the animation, from four blocks to the finished picture](docs/preview.jpg)
 
+**[Try it in your browser](https://tanjeeschuan.github.io/slice-reveal/)**. Images stay on your device.
+
 ```sh
 npm install
 npm run dev                          # open the app
@@ -20,4 +22,7 @@ It needs Chromium (set `CHROMIUM=/path` if it isn't found), and ffmpeg only if t
 - `src/sound.js`: the soundtrack, from Kenney's CC0 RPG sounds
 - `src/export.js`: MP4 encoding in the browser
 
-Sounds by [Kenney](https://www.kenney.nl) (CC0).
+## Licence
+
+[MIT](LICENSE). The sounds are by [Kenney](https://www.kenney.nl) (CC0). Libraries keep their own licences;
+the build collects them in `licenses.txt` and `licenses-ffmpeg.txt`.
